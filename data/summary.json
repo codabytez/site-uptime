@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:54:42.307Z",
+  "generatedAt": "2026-12-05T00:19:06.861Z",
   "sites": [
     {
       "name": "Puppy Dreams",
@@ -8,24 +8,19 @@
       "slug": "puppy-dreams",
       "status": "down",
       "code": 403,
-      "ms": 362,
+      "ms": 503,
       "error": "HTTP 403",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": "2027-05-22T18:06:47.000Z",
-      "sslDaysLeft": 169,
+      "sslDaysLeft": 168,
       "recent": [
-        [
-          1794668150316,
-          0,
-          433
-        ],
         [
           1794685026403,
           0,
@@ -320,6 +315,11 @@
           1796406882307,
           0,
           362
+        ],
+        [
+          1796429946861,
+          0,
+          503
         ]
       ]
     },
@@ -330,24 +330,19 @@
       "slug": "carrollton",
       "status": "down",
       "code": 0,
-      "ms": 35,
+      "ms": 59,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          42
-        ],
         [
           1794685026403,
           0,
@@ -642,6 +637,11 @@
           1796406882307,
           0,
           35
+        ],
+        [
+          1796429946861,
+          0,
+          59
         ]
       ]
     },
@@ -652,24 +652,19 @@
       "slug": "arlington",
       "status": "down",
       "code": 0,
-      "ms": 7,
+      "ms": 167,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          43
-        ],
         [
           1794685026403,
           0,
@@ -964,6 +959,11 @@
           1796406882307,
           0,
           7
+        ],
+        [
+          1796429946861,
+          0,
+          167
         ]
       ]
     },
@@ -974,24 +974,19 @@
       "slug": "garland",
       "status": "down",
       "code": 0,
-      "ms": 10,
+      "ms": 109,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          39
-        ],
         [
           1794685026403,
           0,
@@ -1286,6 +1281,11 @@
           1796406882307,
           0,
           10
+        ],
+        [
+          1796429946861,
+          0,
+          109
         ]
       ]
     },
@@ -1296,24 +1296,19 @@
       "slug": "denton",
       "status": "down",
       "code": 0,
-      "ms": 7,
+      "ms": 110,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          80
-        ],
         [
           1794685026403,
           0,
@@ -1608,6 +1603,11 @@
           1796406882307,
           0,
           7
+        ],
+        [
+          1796429946861,
+          0,
+          110
         ]
       ]
     },
@@ -1618,24 +1618,19 @@
       "slug": "mansfield",
       "status": "down",
       "code": 0,
-      "ms": 16,
+      "ms": 106,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          119
-        ],
         [
           1794685026403,
           0,
@@ -1930,6 +1925,11 @@
           1796406882307,
           0,
           16
+        ],
+        [
+          1796429946861,
+          0,
+          106
         ]
       ]
     },
@@ -1940,24 +1940,19 @@
       "slug": "north-richland-hills",
       "status": "down",
       "code": 0,
-      "ms": 10,
+      "ms": 188,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          67
-        ],
         [
           1794685026403,
           0,
@@ -2252,6 +2247,11 @@
           1796406882307,
           0,
           10
+        ],
+        [
+          1796429946861,
+          0,
+          188
         ]
       ]
     },
@@ -2262,24 +2262,19 @@
       "slug": "round-rock",
       "status": "down",
       "code": 0,
-      "ms": 35,
+      "ms": 192,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          101
-        ],
         [
           1794685026403,
           0,
@@ -2574,6 +2569,11 @@
           1796406882307,
           0,
           35
+        ],
+        [
+          1796429946861,
+          0,
+          192
         ]
       ]
     },
@@ -2584,24 +2584,19 @@
       "slug": "katy",
       "status": "down",
       "code": 0,
-      "ms": 24,
+      "ms": 185,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          172
-        ],
         [
           1794685026403,
           0,
@@ -2896,6 +2891,11 @@
           1796406882307,
           0,
           24
+        ],
+        [
+          1796429946861,
+          0,
+          185
         ]
       ]
     },
@@ -2906,24 +2906,19 @@
       "slug": "missouri-city",
       "status": "down",
       "code": 0,
-      "ms": 36,
+      "ms": 204,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          99
-        ],
         [
           1794685026403,
           0,
@@ -3218,6 +3213,11 @@
           1796406882307,
           0,
           36
+        ],
+        [
+          1796429946861,
+          0,
+          204
         ]
       ]
     },
@@ -3228,24 +3228,19 @@
       "slug": "junction-city",
       "status": "down",
       "code": 0,
-      "ms": 110,
+      "ms": 237,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          142
-        ],
         [
           1794685026403,
           0,
@@ -3540,6 +3535,11 @@
           1796406882307,
           0,
           110
+        ],
+        [
+          1796429946861,
+          0,
+          237
         ]
       ]
     },
@@ -3550,24 +3550,19 @@
       "slug": "wichita-west",
       "status": "down",
       "code": 0,
-      "ms": 68,
+      "ms": 249,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          162
-        ],
         [
           1794685026403,
           0,
@@ -3862,6 +3857,11 @@
           1796406882307,
           0,
           68
+        ],
+        [
+          1796429946861,
+          0,
+          249
         ]
       ]
     },
@@ -3872,24 +3872,19 @@
       "slug": "west-little-rock",
       "status": "down",
       "code": 0,
-      "ms": 108,
+      "ms": 274,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          191
-        ],
         [
           1794685026403,
           0,
@@ -4184,6 +4179,11 @@
           1796406882307,
           0,
           108
+        ],
+        [
+          1796429946861,
+          0,
+          274
         ]
       ]
     },
@@ -4194,24 +4194,19 @@
       "slug": "cordova",
       "status": "down",
       "code": 0,
-      "ms": 119,
+      "ms": 315,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          202
-        ],
         [
           1794685026403,
           0,
@@ -4506,6 +4501,11 @@
           1796406882307,
           0,
           119
+        ],
+        [
+          1796429946861,
+          0,
+          315
         ]
       ]
     },
@@ -4516,24 +4516,19 @@
       "slug": "meridian",
       "status": "down",
       "code": 0,
-      "ms": 102,
+      "ms": 319,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          190
-        ],
         [
           1794685026403,
           0,
@@ -4828,6 +4823,11 @@
           1796406882307,
           0,
           102
+        ],
+        [
+          1796429946861,
+          0,
+          319
         ]
       ]
     },
@@ -4838,24 +4838,19 @@
       "slug": "scottsdale",
       "status": "down",
       "code": 0,
-      "ms": 108,
+      "ms": 299,
       "error": "ENOTFOUND",
-      "lastChecked": "2026-12-04T17:54:42.307Z",
+      "lastChecked": "2026-12-05T00:19:06.861Z",
       "since": "2026-11-05T22:52:22.002Z",
       "uptime": {
         "day": 0,
         "week": 0,
-        "month": 4.04
+        "month": 3.03
       },
       "avgMs": null,
       "sslExpires": null,
       "sslDaysLeft": null,
       "recent": [
-        [
-          1794668150316,
-          0,
-          198
-        ],
         [
           1794685026403,
           0,
@@ -5150,6 +5145,11 @@
           1796406882307,
           0,
           108
+        ],
+        [
+          1796429946861,
+          0,
+          299
         ]
       ]
     }
